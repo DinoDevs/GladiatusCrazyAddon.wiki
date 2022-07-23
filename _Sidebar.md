@@ -1,12 +1,10 @@
 - 🗺️ **Main menu**
   
-  - [Downloads](/DinoDevs/GladiatusCrazyAddon#paperclip-downloads)
   - [Installation](/DinoDevs/GladiatusCrazyAddon/blob/master/documentation/installation.md)
   - [Troubleshooting guide](/DinoDevs/GladiatusCrazyAddon/blob/master/documentation/Troubleshooting.md)
   - [Translation guide](/DinoDevs/GladiatusCrazyAddon/blob/master/documentation/translators/README.md)
   - [Developer Docs](/DinoDevs/GladiatusCrazyAddon/blob/master/documentation/developers/for-developers.md)
   - [GCA Website](https://gladiatus.dinodevs.com/)
-  - [Contact Us](/DinoDevs/GladiatusCrazyAddon#speech_balloon-contact-us)
 
 ***
 
