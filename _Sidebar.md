@@ -1,4 +1,4 @@
-- 🗺️ **Main menu**
+## 🗺️ **Main menu**
   
   - [Installation](/DinoDevs/GladiatusCrazyAddon/blob/master/documentation/installation.md)
   - [Troubleshooting guide](/DinoDevs/GladiatusCrazyAddon/blob/master/documentation/Troubleshooting.md)
@@ -6,9 +6,9 @@
   - [Developer Docs](/DinoDevs/GladiatusCrazyAddon/blob/master/documentation/developers/for-developers.md)
   - [GCA Website](https://gladiatus.dinodevs.com/)
 
-***
+##
 
-- 🔍 **Documentation menu**
+## 🔍 **Documentation menu**
 
   - [Global](/DinoDevs/GladiatusCrazyAddon/blob/master/documentation/features/Documentation%20Global.md)
   - [Overview](/DinoDevs/GladiatusCrazyAddon/blob/master/documentation/features/Documentation%20Overview.md)
@@ -30,9 +30,9 @@
   - [Sounds](/DinoDevs/GladiatusCrazyAddon/blob/master/documentation/features/Documentation%20Sounds.md)
   - [Data](/DinoDevs/GladiatusCrazyAddon/blob/master/documentation/features/Documentation%20Data.md)
 
-***
+##
 
-- ⚙️ **Github**
+## ⚙️ **Github**
   
   - [Current development progress](/DinoDevs/GladiatusCrazyAddon/blob/master/PROGRESS.md)
   - [Feature requests](/DinoDevs/GladiatusCrazyAddon/issues?q=is%3Aopen+is%3Aissue+label%3A"%3Abulb%3A+feature+request")
@@ -40,3 +40,4 @@
   - [Known Bugs](/DinoDevs/GladiatusCrazyAddon/issues?q=is%3Aopen+is%3Aissue+label%3A"%3Abug%3A+bug")
   - [Pull requests](/DinoDevs/GladiatusCrazyAddon/pulls)
 
+##
