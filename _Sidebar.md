@@ -33,6 +33,7 @@
 ## ⚙️ **GitHub menu**
   
   - [Current development progress](/DinoDevs/GladiatusCrazyAddon/blob/master/PROGRESS.md)
+  - [Discussions](/DinoDevs/GladiatusCrazyAddon/discussions)
   - [Feature requests](/DinoDevs/GladiatusCrazyAddon/issues?q=is%3Aopen+is%3Aissue+label%3A"%3Abulb%3A+feature+request")
   - [Enhancement requests](/DinoDevs/GladiatusCrazyAddon/issues?q=is%3Aopen+is%3Aissue+label%3A"🛠%EF%B8%8F+enhancement")
   - [Known Bugs](/DinoDevs/GladiatusCrazyAddon/issues?q=is%3Aopen+is%3Aissue+label%3A"%3Abug%3A+bug")
