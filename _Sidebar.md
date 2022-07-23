@@ -7,7 +7,7 @@
   - [GCA Website](https://gladiatus.dinodevs.com/)
 ##
 
-## 🔍 **Documentation menu**
+## 🔍 **Features doc. menu**
 
   - [Global](/DinoDevs/GladiatusCrazyAddon/blob/master/documentation/features/Documentation%20Global.md)
   - [Overview](/DinoDevs/GladiatusCrazyAddon/blob/master/documentation/features/Documentation%20Overview.md)
