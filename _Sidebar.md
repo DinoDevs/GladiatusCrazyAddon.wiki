@@ -40,4 +40,3 @@
   - [Known Bugs](/DinoDevs/GladiatusCrazyAddon/issues?q=is%3Aopen+is%3Aissue+label%3A"%3Abug%3A+bug")
   - [Pull requests](/DinoDevs/GladiatusCrazyAddon/pulls)
 
-***
