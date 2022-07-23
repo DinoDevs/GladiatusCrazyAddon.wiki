@@ -20,5 +20,5 @@
 
 ##
 
-<p align="center">Contact is possible via GitHub ([Discussions](https://github.com/DinoDevs/GladiatusCrazyAddon/discussions)) or our <a href="https://www.facebook.com/GladiatusCrazyAddOn">Facebook page.</a></p>
+<p align="center">Contact is possible via GitHub <a href="https://github.com/DinoDevs/GladiatusCrazyAddon/discussions">Discussions</a> or our <a href="https://www.facebook.com/GladiatusCrazyAddOn">Facebook page.</a></p>
 
