@@ -30,7 +30,7 @@
   - [Data](/DinoDevs/GladiatusCrazyAddon/blob/master/documentation/features/Documentation%20Data.md)
 ##
 
-## ⚙️ **GitHub**
+## ⚙️ **GitHub menu**
   
   - [Current development progress](/DinoDevs/GladiatusCrazyAddon/blob/master/PROGRESS.md)
   - [Feature requests](/DinoDevs/GladiatusCrazyAddon/issues?q=is%3Aopen+is%3Aissue+label%3A"%3Abulb%3A+feature+request")
