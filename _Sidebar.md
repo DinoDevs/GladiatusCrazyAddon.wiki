@@ -4,6 +4,7 @@
   - [Troubleshooting guide](/DinoDevs/GladiatusCrazyAddon/blob/master/documentation/Troubleshooting.md)
   - [Translation guide](/DinoDevs/GladiatusCrazyAddon/blob/master/documentation/translators/README.md)
   - [Developer Docs](/DinoDevs/GladiatusCrazyAddon/blob/master/documentation/developers/for-developers.md)
+  - [Code of conduct](/DinoDevs/GladiatusCrazyAddon/blob/08dbe8a4568a2d7aae60533c1ba7ee27fea7dbe6/.github/CODE_OF_CONDUCT.md)
   - [GCA Website](https://gladiatus.dinodevs.com/)
 ##
 
@@ -38,4 +39,5 @@
   - [Enhancement requests](/DinoDevs/GladiatusCrazyAddon/issues?q=is%3Aopen+is%3Aissue+label%3A"🛠%EF%B8%8F+enhancement")
   - [Known Bugs](/DinoDevs/GladiatusCrazyAddon/issues?q=is%3Aopen+is%3Aissue+label%3A"%3Abug%3A+bug")
   - [Pull requests](/DinoDevs/GladiatusCrazyAddon/pulls)
+  - [Contributing](/DinoDevs/GladiatusCrazyAddon/blob/master/.github/CONTRIBUTING.md)
 ##
