@@ -1,6 +1,6 @@
 ## 🗺️ **Main menu**
   
-  - [Installation](/DinoDevs/GladiatusCrazyAddon/blob/master/documentation/installation.md)
+  - [Installation documentation](/DinoDevs/GladiatusCrazyAddon/blob/master/documentation/installation.md)
   - [Troubleshooting guide](/DinoDevs/GladiatusCrazyAddon/blob/master/documentation/Troubleshooting.md)
   - [Translation guide](/DinoDevs/GladiatusCrazyAddon/blob/master/documentation/translators/README.md)
   - [Developer Docs](/DinoDevs/GladiatusCrazyAddon/blob/master/documentation/developers/for-developers.md)
